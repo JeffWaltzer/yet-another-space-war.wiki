@@ -1,1 +1,1 @@
-Welcome to the yet-another-space-war wiki!
+Here are the stories we have not yet implemented
