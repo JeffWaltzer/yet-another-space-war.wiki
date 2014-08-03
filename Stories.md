@@ -1,4 +1,9 @@
-* The user can see a list of other users
+# In Progress Stories
+* The user can create a game.
+* The user can see a list of existing games
+* The user can join a game
+
+# To Be Done Stories
 * The user can chat with another user
 * The user can see his ship
 * The user can rotate his ship
@@ -8,9 +13,6 @@
 * The user can see other users' ships.
 * The user can fire photon torpedoes from his ship
 * When a torpedo hits a ship it is destroyed or damaged
-* The user can create a game.
-* The user can see a list of existing games
-* The user can join a game
 * The user can see a list of high scores
 * The user gets points for destroying other users' ships.
 * The gamefield can contain other objects (asteroids, etc)
@@ -29,5 +31,8 @@
 * The screen will update at a rate of at least 20 FPS
 * There can be at least 5 users per game
 * There can be at least 100 games
-* The user can log in
 * The user can sign up (specify username, name, password)
+
+# Done stories
+* The user can see a list of other users
+* The user can log in
