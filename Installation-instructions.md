@@ -4,11 +4,13 @@ These are the instructions for setting up a server to run Yet Another Space Wars
 
 I tripped over a mildly annoying mis-configuration; sudo tries to resolve the machine's host name, and AWS doesn't provide a DNS mapping for it. This is entirely cosmetic; if you skip this step, all that will happen is that sudo will complain, but still work properly. But it complains *every single time* you use it. This annoyed me beyond toleration, so I fixed it.
 
+One line summary of the fix: add an entry to /etc/hosts for the machine's hostname.
+
+This is the only time in these instructions when I actually switched to running as root, rather than using sudo. The reason for doing so here is that the admin user doesn't have rights to write to /etc/passwd, so just running `sudo echo >>/etc/hosts ...` doesn't work; the shell attempts to do the output redirection before exec-ing the sudo command, the output redirect fails, and therefore so does the command. It's possible to use the shell's quoting characters (", ', and/or \) to delay this, but I couldn't be bothered. I had my fill of arcane shell escaping about three decades ago. Much simpler to just switch to root for a moment.
+
 Make **extremely** sure that you use two > symbols, not one. Using two appends to /etc/passwd; using one will overwrite it. Overwriting it is Very Bad; the machine won't be able to resolve localhost, and all kinds of things will malfunction.
 
 The string "ip-172-30-1-89" is the hostname of the machine I tested these on; you must substitute the correct hostname of the machine you're using. If you don't do this, the whole exercise is pointless.
-
-This is the only time in these instructions when I actually switched to running as root. The reason for doing so here is that the admin user doesn't have rights to write to /etc/passwd, so just running `sudo echo >>/etc/hosts ...` doesn't work; the shell attempts to do the output redirect before exec-ing the sudo command, the output redirect fails, and therefore so does the command. It's possible to use the shell's quoting characters (", ', and/or \) to delay this, but I couldn't be bothered. I had my fill of arcane shell escaping about three decades ago. Much simpler to just switch to root for a moment.
 
     sudo su -
     echo >>/etc/hosts 127.0.0.1  ip-172-30-1-89
@@ -16,22 +18,19 @@ This is the only time in these instructions when I actually switched to running 
 
 ## Update the package manager's repository information
 
-As with most distributions, Debian's state changes daily. It is thus important to bring that it up to 
+As with most distributions, Debian's state changes daily. It is thus important to bring it up to 
 date before anything else. This will generally be necessary on any distribution, but the commands may be different.
+
+There are two steps to this; the first command brings the package manager's repository information up to date, and the second one updates any actual packages that are out of date.
 
 The -y and -q options are simply there to tell apt-get to just do what I ask for, without asking me for confirmation, and without nattering at me excessively (it still talks too much with -q, but it's not as bad).
 
     sudo apt-get -y -q update
-
-## Update all of the currently installed packages
-
-Now that the repository information is up to date, we need to make sure that all of the actual packages that are currently installed are up to date too.
-
     sudo apt-get -y -q upgrade
 
 ## Install git
 
-Now that we've finished all of the necessary AWS and Debian housekeeping, it's time to actually start installing the packages we need.
+Now that we've finished all of the necessary AWS and Debian housekeeping, it's time to actually start installing the packages we need. First up is git, so we can access the YASW repository.
 
     sudo apt-get -y -q install git
 
