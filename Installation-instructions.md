@@ -1,4 +1,4 @@
-These are the instructions for setting up a server to run Yet Another Space Wars (hereafter, YASW). I've tested these instructions on an Amazon AWS server, running Debian Linux (ami-116d857a). I've attempted to note the AWS-specific parts. I was ssh'd in as the admin user; by default, that user has the right to use sudo without supplying a password.
+These are the instructions for setting up a server to run Yet Another Space Wars (hereafter, YASW). I've tested these instructions on an Amazon AWS server, running Debian Linux (ami-116d857a). I've attempted to note the AWS-specific and Debian-specific parts. I was ssh'd in as the admin user; by default, that user has the right to use sudo without supplying a password.
 
 ## Fix /etc/hosts (AWS specific; possibly Debian under AWS specific)
 
