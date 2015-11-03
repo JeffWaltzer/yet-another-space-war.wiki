@@ -8,7 +8,7 @@ One line summary of the fix: add an entry to /etc/hosts for the machine's hostna
 
 This is the only time in these instructions when I actually switched to running as root, rather than using sudo. The reason for doing so here is that the admin user doesn't have rights to write to /etc/passwd, so just running `sudo echo >>/etc/hosts ...` doesn't work; the shell attempts to do the output redirection before exec-ing the sudo command, the output redirect fails, and therefore so does the command. It's possible to use the shell's quoting characters (", ', and/or \\) to deal with this, but it's not straightforward, and I just couldn't be bothered. (I had my fill of arcane shell escaping about three decades ago. Much simpler to just switch to root for a moment.)
 
-Make **extremely** sure that you use two > symbols, not one. Using two appends to /etc/passwd; using one will overwrite it. Overwriting it is Very Bad; the machine won't be able to resolve localhost, and all kinds of things will malfunction.
+Make **extremely** sure that you use two > symbols, not one. Using two appends to /etc/hosts; using one will overwrite it. Overwriting it is Very Bad; the machine won't be able to resolve localhost, and all kinds of things will malfunction.
 
 The string "ip-172-30-1-89" is the hostname of the machine I tested these on; you must substitute the correct hostname of the machine you're using. If you don't do this, the whole exercise is pointless.
 
