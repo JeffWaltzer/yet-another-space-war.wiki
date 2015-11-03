@@ -6,11 +6,11 @@ protocol.
 
 Subsequent messages are JSON arrays, of the form:
 
-[object-id, array of poly-lines]
+\[object-id, array of poly-lines\]
 
 For example,
 
-[1, [[10, 10], [10, 20], [16, 20]]]
+\[1, \[\[10, 10\], \[10, 20\], \[16, 20\]\]\]
 
 describes an object whose id is 1, and which consists of two
 lines. The first line is from 10,10 to 10,20; the second line is
@@ -22,7 +22,7 @@ the id may be either a number or a string.
 The array of line coordinates may not be present; that is, the
 message:
 
-[2]
+\[2\]
 
 is valid. The meaning of such a message is to not draw the object
 with id 2 (effectively deleting it).
