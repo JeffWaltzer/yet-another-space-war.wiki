@@ -77,7 +77,8 @@ The URL here is to clone the YASW repository via SSL. This means you won't be ab
 ## Pull in the npm packages that the YASW client code needs
 
     cd ../client
-    npm install
+    npm install 
+### I had to do sudo npm install
 
 ## Copy the client files that the server needs to serve up over to the server's public directory
 
