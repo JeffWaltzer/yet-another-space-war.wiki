@@ -1,0 +1,1 @@
+Figure out where we're going wrong in the server generating JSON. It's in between gamefield generation and conversion to JSON; we're only getting one polygon per screen object.
