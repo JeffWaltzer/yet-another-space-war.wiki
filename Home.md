@@ -4,4 +4,4 @@ Here are the [[Installation Instructions|InstallationInstructions]]
 
 Here is the [[Data Format Sent By The Server|ServerDataFormat]]
 
-Next week: continue extracting fragment_maker
+Next week: figure out why thrust changes score color.
