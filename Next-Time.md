@@ -1,1 +1,1 @@
-Make ship.shape depend upon ship.acceleration.
+Continue extracting game pad object from game pad service.
