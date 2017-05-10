@@ -1,5 +1,7 @@
 Data format:
 
+# Out of date.  Format has changed.
+
 The first thing sent from the server to the client is an integer
 version number. This is a description of version 0 of the data
 protocol.
