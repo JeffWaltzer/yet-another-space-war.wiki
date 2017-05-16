@@ -1,1 +1,1 @@
-Continue extracting game pad object from game pad service.
+Remove assumption that we're always dealing with gamepad 0; use gamepad id to map dom gamepads to gamepad objects.
