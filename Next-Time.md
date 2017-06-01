@@ -1,1 +1,1 @@
-Remove assumption that we're always dealing with gamepad 0; use gamepad id to map dom gamepads to gamepad objects.
+* Make sure gamepads still work
