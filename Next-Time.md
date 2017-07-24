@@ -1,4 +1,3 @@
-- Verify that joysticks still work
 - Verify that we aren't sending redundant screen updates.
 - End to End tests
 - Setup more colors for ships
