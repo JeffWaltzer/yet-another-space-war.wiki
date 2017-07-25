@@ -4,3 +4,4 @@
 - Configurable button mappings.
 - Restart player command.
 - Test multiple browser support still works.
+- Update JS and Node libraries.
