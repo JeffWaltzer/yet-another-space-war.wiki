@@ -4,3 +4,8 @@
 - Configurable button mappings.
 - Test multiple browser support still works.
 - Update JS and Node libraries.
+- Need tests for two bullets at same time.
+- Explode disconnects ship from player?
+- Implement Sun and its gravity.
+- Animate Sun
+
