@@ -1,8 +1,6 @@
-- Refactoring: pull connect_ship() from Game down to Player
 - End to End tests
 - Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
 - Preserve players scores on browser redraw.
 - Configurable button mappings.
-- Restart player command.
 - Test multiple browser support still works.
 - Update JS and Node libraries.
