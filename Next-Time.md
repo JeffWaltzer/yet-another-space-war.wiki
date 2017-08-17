@@ -1,11 +1,9 @@
+- Need tests for two bullets at same time. (Confirmed that this is the source of evil twins.)
+- Configurable button mappings.
 - End to End tests
 - Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
 - Preserve players scores on browser redraw.
-- Configurable button mappings.
 - Test multiple browser support still works.
-- Update JS and Node libraries.
-- Need tests for two bullets at same time.
-- Explode disconnects ship from player?
 - Implement Sun and its gravity.
 - Animate Sun
 
