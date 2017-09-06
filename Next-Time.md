@@ -1,6 +1,6 @@
-- Multiple button mappings (e.g., two fire buttons)
 - Test multiple browser support still works. 
 - Implement Sun and its gravity.
+- Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
 - Animate Sun
