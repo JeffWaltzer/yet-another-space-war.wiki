@@ -1,9 +1,8 @@
-- Test multiple browser support still works. 
-- Implement Sun and its gravity.
+- Implement Sun gravity.
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
 - Animate Sun
 - Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
-- Test Firefox support
 - End to End tests
+- Update to ES6 syntax
