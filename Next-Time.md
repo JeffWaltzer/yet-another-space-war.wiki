@@ -1,3 +1,8 @@
+### Notes
+* Move screen object position out of constructor.
+* Put sun on the edge, just for fun.
+
+### ToDo
 - Implement Sun gravity.
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
