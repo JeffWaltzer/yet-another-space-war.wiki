@@ -1,8 +1,8 @@
 ### Notes
 * Move screen object position out of constructor.
-* Animate Sun
 
 ### ToDo
+* Animate Sun
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
