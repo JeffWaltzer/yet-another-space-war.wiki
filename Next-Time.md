@@ -1,5 +1,5 @@
 ### ToDo
-* Animate Sun
+- Continue Sun animation.
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
