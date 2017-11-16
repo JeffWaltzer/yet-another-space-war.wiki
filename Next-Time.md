@@ -1,6 +1,3 @@
-### Notes
-* Move screen object position out of constructor.
-
 ### ToDo
 * Animate Sun
 - Multiple button mappings (e.g., two fire buttons)
