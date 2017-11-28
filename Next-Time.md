@@ -1,5 +1,5 @@
 ### ToDo
-- Continue Sun animation.
+- Remove dependency on game field always having a sun in ScreenObject#update()
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
