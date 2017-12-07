@@ -1,6 +1,8 @@
 ### ToDo
-- Update to ES6 syntax
+- Extract PhysicsState from ScreenObject
+- Integrate PhysicsState with physics model.
 - Extract out physics model
+- Update to ES6 syntax
 - Multiple button mappings (e.g., two fire buttons)
 - Preserve players scores on browser redraw.
 - Configurable button mappings UI.
