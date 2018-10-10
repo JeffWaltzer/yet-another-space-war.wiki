@@ -9,3 +9,4 @@
 - Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
 - End to End tests
 - spike n-body physics
+- Move keycode constants from client/ship_command.js to somewhere global.
