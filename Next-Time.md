@@ -10,3 +10,4 @@
 - End to End tests
 - spike n-body physics
 - Move keycode constants from client/ship_command.js to somewhere global.
+- Sounds
