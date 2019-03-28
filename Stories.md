@@ -23,6 +23,18 @@
 * Bounce off edge of Universe
 * Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 * Replace CoffeeScript tests with generated JS code (review and clean)
+* Extract PhysicsState from ScreenObject
+* Integrate PhysicsState with physics model.
+* Extract out physics model
+* Update to ES6 syntax
+* Multiple button mappings (e.g., two fire buttons)
+* Preserve players scores on browser redraw.
+* Configurable button mappings UI.
+* Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
+* End to End tests
+* spike n-body physics
+* Move keycode constants from client/ship_command.js to somewhere global.
+* Sounds
 
 
 # Done stories
