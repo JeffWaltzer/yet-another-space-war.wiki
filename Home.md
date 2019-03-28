@@ -1,4 +1,4 @@
-Here are the [[Stories To Be Implemented|StoriesToBeImplemented]]
+Here are the [[Stories To Be Implemented|Stories]]
 
 Here are the [[Installation Instructions|InstallationInstructions]]
 
