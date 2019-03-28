@@ -1,14 +1,7 @@
 # In Progress Stories
-* A ship shows a jet when thrusting.
 
 # To Be Done Stories
-* When a new controller is plugged into a client, a new user is created.
-* Per-controller bindings can be set up.
 * The game can be deployed to a production server.
-* The user can create a game.
-* The user can see a list of existing games
-* The user can chat with another user
-* The sun has a gravity field which affects the ships and torpedoes.
 * The user can see a list of high scores
 * Accelerating a ship burns fuel.
 * The user can see his current fuel level.
@@ -21,12 +14,17 @@
 * The user has a specified number of lives.
 * The user can specify the victory conditions when they create a game. (last standing, specified # of kills, capture the flag)
 * There can be goal points (specific locations) for capture the flag.
-* There can be at least 100 games
 * The user can sign up (specify username, name, password)
 * The user can see a list of other users
-* The user can log in
+* User can log in (session)
+* User can chat with other users
+* User can see games
+* User can create a game
+* Bounce off edge of Universe
+
 
 # Done stories
+* Sun has gravity
 * The user can see his ship
 * The user can rotate his ship
 * The user can accelerate his ship (thrust)
@@ -38,5 +36,11 @@
 * The user gets points for destroying other users' ships.
 * The gamefield can contain other objects (asteroids, etc)
 * Multiple users can play at once.
+* A ship shows a jet when thrusting.
+* When a new controller is plugged into a client, a new user is created.
+* Per-controller bindings can be set up.
+
+# Needs tests
 * The screen will update at a rate of at least 20 FPS
 * There can be at least 5 users per game
+* There can be at least 100 games
