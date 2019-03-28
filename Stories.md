@@ -21,7 +21,7 @@
 * User can see games
 * User can create a game
 * Bounce off edge of Universe
-
+* Update the ServerDataFormat wiki page to match current communication protocol.
 
 # Done stories
 * Sun has gravity
