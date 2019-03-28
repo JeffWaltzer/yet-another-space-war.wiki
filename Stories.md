@@ -22,7 +22,7 @@
 * User can create a game
 * Bounce off edge of Universe
 * Update the [[ServerDataFormat]] wiki page to match current communication protocol.
-* Replace CoffeeScript tests with generated JS code (review and fix)
+* Replace CoffeeScript tests with generated JS code (review and clean)
 
 
 # Done stories
