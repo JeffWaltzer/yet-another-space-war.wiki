@@ -1,3 +1,5 @@
+# 10 August 2021
+
 * client and server both run without complaint
 * client shows a blank space field
 * client attempts to establish a websocket; unclear whether it succeeds
@@ -9,3 +11,6 @@ Spike a minimal websocket client/server pair. Use the spike client to test the r
 
 ### ToDo:
 fix package.json in client and server to specify version numbers.
+
+### Notes
+Use react-create-app to create real client.
