@@ -1,6 +1,14 @@
 # In Progress Stories
 
-# To Be Done Stories
+# To be worked on next Stories
+* Update the [[ServerDataFormat]] wiki page to match current communication protocol.
+* Update installation instructions.
+* Add README and license files
+* Write React client
+* Figure out client selection mechanism. 
+* Figure package.json to pull in client code for server to use.
+
+# To be considered Stories
 * The game can be deployed to a production server.
 * The user can see a list of high scores
 * Accelerating a ship burns fuel.
@@ -21,7 +29,6 @@
 * User can see games
 * User can create a game
 * Bounce off edge of Universe
-* Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 * Replace CoffeeScript tests with generated JS code (review and clean)
 * Extract PhysicsState from ScreenObject
 * Integrate PhysicsState with physics model.
