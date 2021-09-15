@@ -1,30 +1,35 @@
-Data format:
+1. Server to client
 
-# Out of date.  Format has changed.
+The protocol is a series of JSON objects. The top level object
+consists of an array of polygon objects, under the key "polygons" and
+an array of two integers describing the screen size, under the name
+"field_size", like this:
 
-The first thing sent from the server to the client is an integer
-version number. This is a description of version 0 of the data
-protocol.
+`{`
+`"polygons" : [...]`
+`"field_size" : [1024, 1024]`
+`}`
 
-Subsequent messages are JSON arrays, of the form:
+The field size is simply the logical width and height of the
+playfield; all coordinates are in this system.
 
-\[object-id, array of poly-lines\]
+Each polygon consists of 1 or more wireframe objects, a score object,
+and a position objects. The score is a simple integer, and the
+position is the x,y coordinates of the polygon.
 
-For example,
+The wireframe(s) consist of a color, which is a string, and an array
+of x-y coordinates. The screen object is drawn using those points and
+the specified color.
 
-\[1, \[\[10, 10\], \[10, 20\], \[16, 20\]\]\]
+2. Client to server
 
-describes an object whose id is 1, and which consists of two
-lines. The first line is from 10,10 to 10,20; the second line is
-from 10,20 to 16, 20.
+The protocol for client commands is simple strings, one per line. The
+commands are:
 
-The coordinates for the lines are numbers in gameboard space, but
-the id may be either a number or a string.
-
-The array of line coordinates may not be present; that is, the
-message:
-
-\[2\]
-
-is valid. The meaning of such a message is to not draw the object
-with id 2 (effectively deleting it).
+- fire
+- thrust_on
+- thrust_off
+- clone
+- rotate_right
+- rotate_left
+- rotate_stop
