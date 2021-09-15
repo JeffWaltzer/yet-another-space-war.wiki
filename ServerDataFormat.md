@@ -1,4 +1,4 @@
-1. Server to client
+### Server to client
 
 The protocol is a series of JSON objects. The top level object
 consists of an array of polygon objects, under the key "polygons" and
@@ -21,7 +21,7 @@ The wireframe(s) consist of a color, which is a string, and an array
 of x-y coordinates. The screen object is drawn using those points and
 the specified color.
 
-1. Client to server
+### Client to server
 
 The protocol for client commands is simple strings, one per line. The
 commands are:
