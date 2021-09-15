@@ -21,7 +21,7 @@ The wireframe(s) consist of a color, which is a string, and an array
 of x-y coordinates. The screen object is drawn using those points and
 the specified color.
 
-2. Client to server
+1. Client to server
 
 The protocol for client commands is simple strings, one per line. The
 commands are:
