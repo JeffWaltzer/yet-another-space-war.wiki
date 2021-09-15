@@ -1,7 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 * Update installation instructions.
 * Add README and license files
 * Write React client
@@ -60,6 +59,7 @@
 * A ship shows a jet when thrusting.
 * When a new controller is plugged into a client, a new user is created.
 * Per-controller bindings can be set up.
+* Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
