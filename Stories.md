@@ -1,9 +1,10 @@
 # In Progress Stories
 
 # To be worked on next Stories
+* Spike a react client that uses websockets
 * Write React client
 * Figure out client selection mechanism. 
-* Figure package.json to pull in client code for server to use.
+* Figure out mechanism for releasing client code to server.
 
 # To be considered Stories
 * Move documentation out of old wiki
