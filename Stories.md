@@ -7,6 +7,7 @@
 * Figure package.json to pull in client code for server to use.
 
 # To be considered Stories
+* Move documentation out of old wiki
 * The game can be deployed to a production server.
 * The user can see a list of high scores
 * Accelerating a ship burns fuel.
