@@ -1,7 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Add README and license files
 * Write React client
 * Figure out client selection mechanism. 
 * Figure package.json to pull in client code for server to use.
@@ -60,6 +59,7 @@
 * When a new controller is plugged into a client, a new user is created.
 * Per-controller bindings can be set up.
 * Update the [[ServerDataFormat]] wiki page to match current communication protocol.
+* Add README and license files
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
