@@ -1,7 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Update installation instructions.
 * Add README and license files
 * Write React client
 * Figure out client selection mechanism. 
