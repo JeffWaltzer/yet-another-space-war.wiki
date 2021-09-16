@@ -67,21 +67,12 @@ This does not install Grunt, just the command-line wrapper for running it. We'll
 
 The URL here is to clone the YASW repository via SSL. This means you won't be able to push changes back to the Github repository. If you have permission from us, or if you're working from a fork, you should use the appropriate URL to clone via the git protocol.
 
-    git clone https://github.com/JeffWaltzer/yet-another-space-war.git
+    git clone https://github.com/JeffWaltzer/yasw-server.git
 
 ## Pull in the npm packages that the YASW server code needs
 
-    cd yet-another-space-war/server
+    cd yasw-server
     npm install
-
-## Pull in the npm packages that the YASW client code needs
-
-    cd ../client
-    npm install
-
-## Copy the client files that the server needs to serve up over to the server's public directory
-
-    grunt release
 
 ## Fire up the server
 
@@ -93,3 +84,7 @@ This will give you a YASW server, listening on port 3000, and logging to stdout.
 ## Play!
 
 Point a web browser at port 3000 on the server.
+
+## Copy the client files that the server needs to serve up over to the server's public directory
+
+The server comes with a version of the YASW client already present, which is why you were able to run the program. If you change the client, or write a new one, you will need to copy the client's release code to the server's `public` folder.
