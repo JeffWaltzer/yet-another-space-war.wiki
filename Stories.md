@@ -1,7 +1,15 @@
 # In Progress Stories
+* Spike a react client that uses websockets
+
+    URLs for reference:
+
+      https://www.npmjs.com/package/react-use-websocket (probably overkill)
+      https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/
+
+    Currently failing Babel compilation because it can't find the module
+    'websocket'. Probably an npm-install to fix.
 
 # To be worked on next Stories
-* Spike a react client that uses websockets
 * Write React client
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
