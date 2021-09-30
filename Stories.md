@@ -6,8 +6,7 @@
       https://www.npmjs.com/package/react-use-websocket (probably overkill)
       https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/
 
-    Currently failing Babel compilation because it can't find the module
-    'websocket'. Probably an npm-install to fix.
+    Currently failing to connect web socket. (No idea why yet)
 
 # To be worked on next Stories
 * Write React client
