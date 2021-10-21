@@ -6,7 +6,9 @@
       https://www.npmjs.com/package/react-use-websocket (probably overkill)
       https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/
 
-    Currently failing to connect web socket. (No idea why yet)
+    Currently failing to connect web socket. (We believe it's missing path components in the URL, but are still confirming)
+
+    When deploying, copy the build directory to the public directory.
 
 # To be worked on next Stories
 * Write React client
