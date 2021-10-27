@@ -12,6 +12,7 @@
 
 # To be worked on next Stories
 * Get server tests running
+* Console log when server is up.
 * Write React client
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
