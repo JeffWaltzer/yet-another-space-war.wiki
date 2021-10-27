@@ -11,11 +11,13 @@
     When deploying, copy the build directory to the public directory.
 
 # To be worked on next Stories
+* Get server tests running
 * Write React client
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
 
 # To be considered Stories
+* get angularjs unit tests running again.
 * Move documentation out of old wiki
 * The game can be deployed to a production server.
 * The user can see a list of high scores
