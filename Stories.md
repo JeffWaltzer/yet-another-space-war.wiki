@@ -12,7 +12,6 @@
 
 # To be worked on next Stories
 * Get server tests running
-* Console log when server is up.
 * Write React client
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
@@ -54,7 +53,6 @@
 * Move keycode constants from client/ship_command.js to somewhere global.
 * Sounds
 
-
 # Done stories
 * Sun has gravity
 * The user can see his ship
@@ -73,6 +71,7 @@
 * Per-controller bindings can be set up.
 * Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 * Add README and license files
+* Console log when server is up.
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
