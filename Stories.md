@@ -1,8 +1,8 @@
 # In Progress Stories
 * Get server tests running
-* Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 
 # To be worked on next Stories
+* Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Write React client
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
