@@ -2,6 +2,7 @@
 * Get server tests running
 
 # To be worked on next Stories
+* Make server tests pass without client code present
 * Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Write React client
 * Figure out client selection mechanism. 
