@@ -8,6 +8,7 @@
 * Figure out client selection mechanism. 
 * Figure out mechanism for releasing client code to server.
 * Remove server startup message from test output
+  (Inject stdout into yasw_server.create; use a dummy for tests)
 
 # To be considered Stories
 * get angularjs unit tests running again.
