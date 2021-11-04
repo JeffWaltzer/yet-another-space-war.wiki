@@ -1,8 +1,8 @@
 # In Progress Stories
-* Get server tests running
-
-# To be worked on next Stories
 * Make server tests pass without client code present
+  Need to get filesystem mocks working properly. See yasw_test:137
+  In order to test, public/ must be empty.
+# To be worked on next Stories
 * Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Write React client
 * Figure out client selection mechanism. 
@@ -64,6 +64,7 @@
 * Update the [[ServerDataFormat]] wiki page to match current communication protocol.
 * Add README and license files
 * Console log when server is up.
+* Get server tests running
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
