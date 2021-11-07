@@ -13,3 +13,4 @@ So, instead, I suggest:
 1. Clients are independent `npm` packages.
 1. They are listed in the `package.json` file's `config` section, under a suitable key (e.g. `'yasw-clients'`). This implies that the server can only use clients that we've 'approved' by listing them in the config section.
 1. It's up to whoever is installing the server to also do a `npm install` for at least one client. We should check and do something not-stupid if there are no clients installed at server startup time. We could maybe add a GUI for this later if we wanted.
+1. At startup, the server retrieves the list of clients from the config section, and then checks the npm metadata to see which of them are installed and where. It then adds routing table entries as necessary to hook up the installed clients.
