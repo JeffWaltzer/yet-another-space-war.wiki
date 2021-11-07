@@ -9,5 +9,5 @@ The basic idea is that we install clients into the server as npm packages, and t
 I was originally wanting to add another section to `package.json` like `devDependancies`, but `npm` doesn't seem to support that sort of thing. So, instead, I suggest:
 
 1. Clients are independent `npm` packages.
-1. They are listed in the `package.json` file's `config` section, under a suitable key.
-1. It's up to whoever is installing the server to also do a `npm install` for at least one client. (We should check and do something not-stupid if there are no clients installed at server startup time.)
+1. They are listed in the `package.json` file's `config` section, under a suitable key. (This implies that the server can only use clients that we've 'approved', by listing them here.)
+1. It's up to whoever is installing the server to also do a `npm install` for at least one client. (We should check and do something not-stupid if there are no clients installed at server startup time.) (We could maybe add a GUI for this later if we wanted. Need to be careful to avoid command injection attacks if we do. The list of clients in `config` will help some with that.)
