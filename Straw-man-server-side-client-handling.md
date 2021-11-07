@@ -1,4 +1,5 @@
-* Proposed architecture for handling yasw clients (from the server's point of view)
+# Proposed architecture for handling yasw clients (from the server's point of view)
+
 From the server's point of view, a client is nothing but a set of static assets to be served up. The server doesn't really care about the fact that those assets include Javascript code which will connect back to the server. It just needs to know where to find the assets, and when to serve them up.
 
 This proposal doesn't address the 'when to serve them up' part; I expect we'll do something like a path convention: `https://server.net/clients/angularjs-client`, `https://server.net/clients/react-client`, etc. But that's not important right now.
