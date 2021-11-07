@@ -11,5 +11,5 @@ I was originally wanting to add another section to `package.json` like `devDepen
 So, instead, I suggest:
 
 1. Clients are independent `npm` packages.
-1. They are listed in the `package.json` file's `config` section, under a suitable key (e.g. `'yasw-clients'`). This implies that the server can only use clients that we've 'approved' by listing them in the config section. See https://docs.npmjs.com/cli/v7/commands/npm-config.
+1. They are listed in the `package.json` file's `config` section, under a suitable key (e.g. `'yasw-clients'`). This implies that the server can only use clients that we've 'approved' by listing them in the config section.
 1. It's up to whoever is installing the server to also do a `npm install` for at least one client. We should check and do something not-stupid if there are no clients installed at server startup time. We could maybe add a GUI for this later if we wanted.
