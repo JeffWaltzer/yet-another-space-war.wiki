@@ -1,7 +1,8 @@
 # In Progress Stories
-* Make server tests pass without client code present
+### Make server tests pass without client code present
 * Need to get filesystem mocks working properly. See yasw_test:137
-* In order to test, public/ must be empty.
+* yasw_server.js:119 mock fs.createReadStream and readStream methods.
+* In  order to test, public/ must be empty.
 # To be worked on next Stories
 * Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Write React client
