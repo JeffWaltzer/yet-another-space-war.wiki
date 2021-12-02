@@ -1,6 +1,6 @@
 # In Progress Stories
 ### Make server tests pass without client code present
-* Need to get filesystem mocks working properly. See yasw_test:137
+* Need to get filesystem mocks working properly. See spec/obj/game_data_spec.js:137
 * yasw_server.js:119 mock fs.createReadStream and readStream methods.
 * In  order to test, public/ must be empty.
 * First try failed mysteriously; proceed in baby steps.
