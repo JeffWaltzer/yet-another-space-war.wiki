@@ -1,5 +1,9 @@
 # In Progress Stories
 ### Make server tests pass without client code present
+* Steps 
+  * Restore game.html file
+  * Remove network stack from specs
+  * Remove game.html file and debug
 * Need to get filesystem mocks working properly. See spec/obj/game_data_spec.js:137
 * yasw_server.js:119 mock fs.createReadStream and readStream methods.
 * In  order to test, public/ must be empty.
