@@ -1,6 +1,6 @@
 # In Progress Stories
 Pick up work at `game_data_spec.coffee:12`
-The stub for setHeader isn't setting the header array somehow. Tried `self.`, `this.`, and `fake_response.`
+do_fake_request does not do redirects (tests expect redirects)
 
 ### Make server tests pass without client code present
 * Steps 
