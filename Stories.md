@@ -1,6 +1,6 @@
 # In Progress Stories
-Pick up work at `game_data_spec.coffee:12`
-do_fake_request does not do redirects (tests expect redirects)
+Pick up work at `static_file_spec.coffee:25`
+add test for pipe.
 
 ### Make server tests pass without client code present
 * Steps 
