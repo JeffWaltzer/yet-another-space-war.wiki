@@ -1,6 +1,9 @@
 # In Progress Stories
-Pick up work at `static_file_spec.coffee:25`
-add test for pipe.
+Add test that pipe gets called by yasw_server#on_open.
+Finish cleaning up game_data_spec (un-comment stuff)
+Maybe move test(s) for static file handling out of game_data_spec and into static_file_spec
+Inspect yasw_server original tests vs. current ones for test coverage.
+Review yasw_server and specs for coherence and clarity.
 
 ### Make server tests pass without client code present
 * Steps 
