@@ -1,6 +1,5 @@
 # In Progress Stories
-* Add test that pipe gets called by yasw_server#on_open.
-* Finish cleaning up game_data_spec (un-comment stuff)
+* Finish cleaning up game_data_spec (remove duplication; e.g. fake_response, ditch console.log calls)
 * Maybe move test(s) for static file handling out of game_data_spec and into static_file_spec
 * Inspect yasw_server original tests vs. current ones for test coverage.
 * Review yasw_server and specs for coherence and clarity.
