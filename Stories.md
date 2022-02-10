@@ -1,5 +1,4 @@
 # In Progress Stories
-* Finish cleaning up game_data_spec (remove duplication; e.g. fake_request, ditch console.log calls)
 * Maybe move test(s) for static file handling out of game_data_spec and into static_file_spec
 * Inspect yasw_server original tests vs. current ones for test coverage.
 * Review yasw_server and specs for coherence and clarity.
