@@ -1,5 +1,6 @@
 # In Progress Stories
-* Maybe move test(s) for static file handling out of game_data_spec and into static_file_spec
+* Make bookmark specs pass.
+* Add unit test for yasw_server#on_open in `yasw_server_spec.js`
 * Inspect yasw_server original tests vs. current ones for test coverage.
 * Review yasw_server and specs for coherence and clarity.
 
