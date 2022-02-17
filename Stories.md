@@ -1,8 +1,8 @@
 # In Progress Stories
-* Make bookmark specs pass.
-* Add unit test for yasw_server#on_open in `yasw_server_spec.js`
+* Make sure we done with yasw server unit tests.
 * Inspect yasw_server original tests vs. current ones for test coverage.
 * Review yasw_server and specs for coherence and clarity.
+* Delete commented out code.
 
 ### Make server tests pass without client code present
 * Steps 
