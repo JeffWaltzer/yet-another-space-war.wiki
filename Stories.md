@@ -1,5 +1,5 @@
 # In Progress Stories
-* Make sure we done with yasw server unit tests.
+* Make sure we done with yasw server unit tests. (Move game_data_spec over and split into reasonable chunks.)
 * Inspect yasw_server original tests vs. current ones for test coverage.
 * Review yasw_server and specs for coherence and clarity.
 * Delete commented out code.
