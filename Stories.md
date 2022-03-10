@@ -1,8 +1,5 @@
 # In Progress Stories
-* Make sure we done with yasw server unit tests. (Move game_data_spec over and split into reasonable chunks.)
-* Inspect yasw_server original tests vs. current ones for test coverage.
-* Review yasw_server and specs for coherence and clarity.
-* Delete commented out code.
+Finish static_file_spec.js cleanup; second it "should load the specified file if it exists" (line 34)
 
 ### Make server tests pass without client code present
 * Steps 
