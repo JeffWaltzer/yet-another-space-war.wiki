@@ -1,14 +1,14 @@
 # In Progress Stories
-Finish static_file_spec.js cleanup; second it "should load the specified file if it exists" (line 34)
-
+* Move Angular client to sub directory and add client selection page.
 
 # To be worked on next Stories
-* Figure out how to implement 'When deploying, copy the build directory to the public directory.'
-* Write React client
-* Figure out client selection mechanism. 
-* Figure out mechanism for releasing client code to server.
+* Add React client.
 * Remove server startup message from test output
-  (Inject stdout into yasw_server.create; use a dummy for tests)
+  (Inject stdout into yasw_server.create; use a dummy for tests).
+  Timebox, as this is an annoyance, not a bug.
+* Separate clients into separate projects.
+* Figure out how to implement 'When deploying, copy the build directory to the public directory.'
+* Figure out mechanism for releasing client code to server.
 
 # To be considered Stories
 * get angularjs unit tests running again.
