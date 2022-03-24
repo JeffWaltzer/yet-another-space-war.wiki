@@ -1,16 +1,7 @@
 # In Progress Stories
 Finish static_file_spec.js cleanup; second it "should load the specified file if it exists" (line 34)
 
-### Make server tests pass without client code present
-* Steps 
-  * Restore game.html file
-  * Remove network stack from specs
-  * Remove game.html file and debug
-* Need to get filesystem mocks working properly. See spec/obj/game_data_spec.js:137
-* yasw_server.js:119 mock fs.createReadStream and readStream methods.
-* In  order to test, public/ must be empty.
-* First try failed mysteriously; proceed in baby steps.
-* Check for multiple server instantiations. Does introducing FS mocks cause this?
+
 # To be worked on next Stories
 * Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Write React client
@@ -76,6 +67,7 @@ Finish static_file_spec.js cleanup; second it "should load the specified file if
 * Add README and license files
 * Console log when server is up.
 * Get server tests running
+* Make server tests pass without client code present
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
