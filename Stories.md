@@ -1,6 +1,8 @@
 # In Progress Stories
 * Move Angular client to sub directory and add client selection page.
 
+Context: Trying to write spec for serving up a landing page. landing_page_spec.js:42. Jasmine is complaining that we're calling `callFake` on undefined. Whiskey Tango Foxtrot?
+
 # To be worked on next Stories
 * Add React client.
 * Remove server startup message from test output
