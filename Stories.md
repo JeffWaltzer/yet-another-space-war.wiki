@@ -1,7 +1,7 @@
 # In Progress Stories
 * Move Angular client to sub directory and add client selection page.
 
-Context: Trying to write spec for serving up a landing page. landing_page_spec.js:42. Jasmine is complaining that we're calling `callFake` on undefined. Whiskey Tango Foxtrot?
+Context: server code to call `pipe` (yasw_server.js:125) is not happening until long after the test finishes.
 
 # To be worked on next Stories
 * Add React client.
