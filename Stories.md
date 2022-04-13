@@ -1,7 +1,6 @@
 # In Progress Stories
-* Move Angular client to sub directory and add client selection page.
-
-Context: server code to call `pipe` (yasw_server.js:125) is not happening until long after the test finishes.
+* Add client selection page.
+* Remove redirect from index.html
 
 # To be worked on next Stories
 * Add React client.
@@ -50,6 +49,7 @@ Context: server code to call `pipe` (yasw_server.js:125) is not happening until 
 * Sounds
 
 # Done stories
+* Move Angular client to sub directory 
 * Sun has gravity
 * The user can see his ship
 * The user can rotate his ship
