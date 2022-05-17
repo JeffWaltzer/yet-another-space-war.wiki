@@ -1,4 +1,6 @@
 # In Progress Stories
+Re-do landing page spec following https://www.npmjs.com/package/node-mocks-http
+
 * Add client selection page.
 * Remove redirect from index.html
 
