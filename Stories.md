@@ -1,5 +1,5 @@
 # In Progress Stories
-Re-do landing page spec following https://www.npmjs.com/package/node-mocks-http
+Finish merging common code; `do_fake_request` in `game_data_spec.js`. Maybe move `make_fake_request`, `make_fake_response`, and `do_fake_request` out to a helpers file?
 
 * Add client selection page.
 * Remove redirect from index.html
