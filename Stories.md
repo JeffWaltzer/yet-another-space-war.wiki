@@ -1,6 +1,10 @@
 # In Progress Stories
 Finish merging common code; `do_fake_request` in `game_data_spec.js`. Maybe move `make_fake_request`, `make_fake_response`, and `do_fake_request` out to a helpers file?
 
+# To be worked on next Stories
+* Get client tests working
+* Un-coffee client tests
+* Re-merge client
 * Add client selection page.
 * Remove redirect from index.html
 
