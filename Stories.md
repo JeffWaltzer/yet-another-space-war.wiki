@@ -4,17 +4,15 @@
 * Re-merge client
 * Add client selection page.
 * Remove redirect from index.html
-
-# To be worked on next Stories
 * Add React client.
 * Remove server startup message from test output
   (Inject stdout into yasw_server.create; use a dummy for tests).
   Timebox, as this is an annoyance, not a bug.
-* Separate clients into separate projects.
 * Figure out how to implement 'When deploying, copy the build directory to the public directory.'
 * Figure out mechanism for releasing client code to server.
 
 # To be considered Stories
+* Separate clients into separate projects.
 * get angularjs unit tests running again.
 * Move documentation out of old wiki
 * The game can be deployed to a production server.
