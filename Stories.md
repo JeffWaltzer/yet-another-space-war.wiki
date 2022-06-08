@@ -1,8 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Get client tests working
-* Un-coffee client tests
 * Re-merge client
 * Add client selection page.
 * Remove redirect from index.html
