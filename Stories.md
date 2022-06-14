@@ -3,7 +3,6 @@
 # To be worked on next Stories
 * Re-merge client
 * Add client selection page.
-* Remove redirect from index.html
 * Add React client.
 * Remove server startup message from test output
   (Inject stdout into yasw_server.create; use a dummy for tests).
