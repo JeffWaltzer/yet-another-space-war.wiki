@@ -2,6 +2,7 @@
 
 # To be worked on next Stories
 * Re-merge client
+* Remove coffee from client
 * Add client selection page.
 * Add React client.
 * Remove server startup message from test output
