@@ -5,6 +5,7 @@
 * Remove coffee from client
 * Add client selection page.
 * Add React client.
+* Ditch Grunt
 * Remove server startup message from test output
   (Inject stdout into yasw_server.create; use a dummy for tests).
   Timebox, as this is an annoyance, not a bug.
