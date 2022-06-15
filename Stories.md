@@ -1,16 +1,12 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Re-merge client
 * Remove coffee from client
-* Add client selection page.
+* Ditch Grunt in client
 * Add React client.
-* Ditch Grunt
 * Remove server startup message from test output
   (Inject stdout into yasw_server.create; use a dummy for tests).
   Timebox, as this is an annoyance, not a bug.
-* Figure out how to implement 'When deploying, copy the build directory to the public directory.'
-* Figure out mechanism for releasing client code to server.
 
 # To be considered Stories
 * Separate clients into separate projects.
