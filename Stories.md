@@ -4,6 +4,7 @@
 * Add React client.
 
 # To be considered Stories
+* Update to ES6 syntax
 * Separate clients into separate projects.
 * Move documentation out of old wiki
 * The game can be deployed to a production server.
@@ -15,7 +16,7 @@
 * When shields are up, they burn fuel
 * If a ship is out of fuel, it cannot put up shields.
 * The user can refuel (base of some sort?)
-* There can be computer-controlled ships for opponents
+* There can be 'AI' controlled ships for opponents
 * The user has a specified number of lives.
 * The user can specify the victory conditions when they create a game. (last standing, specified # of kills, capture the flag)
 * There can be goal points (specific locations) for capture the flag.
@@ -26,13 +27,10 @@
 * User can see games
 * User can create a game
 * Bounce off edge of Universe
-* Replace CoffeeScript tests with generated JS code (review and clean)
 * Extract PhysicsState from ScreenObject
 * Integrate PhysicsState with physics model.
 * Extract out physics model
-* Update to ES6 syntax
 * Multiple button mappings (e.g., two fire buttons)
-* Preserve players scores on browser redraw.
 * Configurable button mappings UI.
 * Begin disentangling sockets from players (players still have a command socket, but there's a separate screen update socket).
 * End to End tests
@@ -40,28 +38,8 @@
 * Move keycode constants from client/ship_command.js to somewhere global.
 * Sounds
 
-# Done stories
-* Move Angular client to sub directory 
-* Sun has gravity
-* The user can see his ship
-* The user can rotate his ship
-* The user can accelerate his ship (thrust)
-* The user can see other elements of the gamefield (sun, planets, etc.)
-* The user can see other users' ships.
-* The user can join a game
-* The user can fire photon torpedoes from his ship
-* When a torpedo hits a ship it is destroyed or damaged
-* The user gets points for destroying other users' ships.
-* The gamefield can contain other objects (asteroids, etc)
-* Multiple users can play at once.
-* A ship shows a jet when thrusting.
-* When a new controller is plugged into a client, a new user is created.
-* Per-controller bindings can be set up.
-* Update the [[ServerDataFormat]] wiki page to match current communication protocol.
-* Add README and license files
-* Console log when server is up.
-* Get server tests running
-* Make server tests pass without client code present
+#BUG 
+* Preserve players scores on browser redraw.
 
 # Needs tests
 * The screen will update at a rate of at least 20 FPS
