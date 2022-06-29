@@ -2,9 +2,6 @@
 
 # To be worked on next Stories
 * Add React client.
-* Remove server startup message from test output
-  (Inject stdout into yasw_server.create; use a dummy for tests).
-  Timebox, as this is an annoyance, not a bug.
 
 # To be considered Stories
 * Separate clients into separate projects.
