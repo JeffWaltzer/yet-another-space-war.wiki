@@ -1,8 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Remove coffee from client
-* Ditch Grunt in client
 * Add React client.
 * Remove server startup message from test output
   (Inject stdout into yasw_server.create; use a dummy for tests).
@@ -10,7 +8,6 @@
 
 # To be considered Stories
 * Separate clients into separate projects.
-* get angularjs unit tests running again.
 * Move documentation out of old wiki
 * The game can be deployed to a production server.
 * The user can see a list of high scores
