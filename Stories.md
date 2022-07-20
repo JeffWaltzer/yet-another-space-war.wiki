@@ -1,7 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Finish updating jasmine; in particular, fix spies.
 * Add React client.
 
 # To be considered Stories
