@@ -3,6 +3,10 @@
 # To be worked on next Stories
 * Continue React client
 1.  yasw-server does not set the mime type properly for svg file. Fix.
+* Add test framework to react client
+* Add deploy script
+* Add websocket to client
+* Rip out demo code and replace with game display
 
 # To be considered Stories
 * Update to ES6 syntax
