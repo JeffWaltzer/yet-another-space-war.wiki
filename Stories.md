@@ -2,7 +2,8 @@
 
 # To be worked on next Stories
 * Continue React client
-1.  yasw-server does not set the mime type properly for svg file. Fix.
+** How to integrate vite and jest: https://hung.dev/posts/jest-vite
+
 * Add test framework to react client
 * Add deploy script
 * Add websocket to client
