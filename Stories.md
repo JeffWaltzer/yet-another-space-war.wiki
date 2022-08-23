@@ -1,10 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Continue React client
-** How to integrate vite and jest: https://hung.dev/posts/jest-vite
-
-* Add test framework to react client
 * Add deploy script
 * Add websocket to client
 * Rip out demo code and replace with game display
