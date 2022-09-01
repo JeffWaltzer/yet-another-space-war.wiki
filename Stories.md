@@ -1,7 +1,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Add deploy script
 * Continue react client spike
 * Add websocket to client
 * Rip out demo code and replace with game display
