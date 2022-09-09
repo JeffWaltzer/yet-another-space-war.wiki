@@ -2,8 +2,9 @@
 
 # To be worked on next Stories
 * write a react test
-  * Barfing on JSX
-  * Redo eject?
+  * Enzyme shallow rendering of JSX doesn't seem to work.
+  * Timebox enzyme and maybe go back to react-test?
+* Current plan: render static JSON (steal a frame from the angular client)
 * Continue react client spike
 * Add websocket to client
 * Rip out demo code and replace with game display
