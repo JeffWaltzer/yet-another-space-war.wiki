@@ -2,8 +2,7 @@
 
 # To be worked on next Stories
 * write a react test
-  * Enzyme shallow rendering of JSX doesn't seem to work.
-  * Timebox enzyme and maybe go back to react-test?
+  * Tests aren't finding .toHaveSize(); wtf? Thing work if we call .length inside of expect(), but.
 * Current plan: render static JSON (steal a frame from the angular client)
 * Continue react client spike
 * Add websocket to client
