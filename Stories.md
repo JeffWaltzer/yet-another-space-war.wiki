@@ -1,6 +1,7 @@
 # In Progress Stories
 
 # To be worked on next Stories
+* Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
 * Current plan: render static JSON (steal a frame from the angular client)
 ** JSON file sun.json contains sample JSON.
 * Continue react client spike
