@@ -1,12 +1,15 @@
+# Reference items
+* Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
+
 # In Progress Stories
 
 # To be worked on next Stories
-* Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
-* Current plan: render static JSON (steal a frame from the angular client)
-** JSON file sun.json contains sample JSON.
-* Continue react client spike
+* Render polygons with multiple wireframes
+* Render color
+* Render score
 * Add websocket to client
-* Rip out demo code and replace with game display
+* Keyboard input
+* Joystick input
 
 # To be considered Stories
 * Update to ES6 syntax
