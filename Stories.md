@@ -1,5 +1,6 @@
 # Reference items
 * Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
+* Sample SVG is docs/
 
 # In Progress Stories
 
