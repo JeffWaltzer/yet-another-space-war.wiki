@@ -1,3 +1,6 @@
+# Bookmark
+Figure out how to make generation of g-tags React-ish
+
 # Reference items
 * Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
 * Sample SVG is docs/
