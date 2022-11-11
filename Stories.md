@@ -1,5 +1,5 @@
 # Bookmark
-Figure out how to make generation of g-tags React-ish
+Render static JSON and see if the client works E2E with static rendering.
 
 # Reference items
 * Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
