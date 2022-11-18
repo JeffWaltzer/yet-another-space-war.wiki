@@ -1,14 +1,11 @@
-# Bookmark
-Render static JSON and see if the client works E2E with static rendering.
-
 # Reference items
 * Use https://www.samdawson.dev/article/svg-graph-testing to test SVG
-* Sample SVG is docs/
+* Sample SVG is in react-client/docs/
 
 # In Progress Stories
 
 # To be worked on next Stories
-* Render polygons with multiple wireframes
+* Render static JSON and see if the client works E2E with static rendering.
 * Render color
 * Render score
 * Add websocket to client
