@@ -4,7 +4,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Render color
 * Render score
 * Add websocket to client
 * Keyboard input
