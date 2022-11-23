@@ -4,7 +4,7 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Render score
+* Render score in correct position (20 pixels above the polygon's position)
 * Add websocket to client
 * Keyboard input
 * Joystick input
