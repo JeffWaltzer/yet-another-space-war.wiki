@@ -4,7 +4,9 @@
 # In Progress Stories
 
 # To be worked on next Stories
+* Generate proper key for score text tags
 * Render score in correct position (20 pixels above the polygon's position)
+
 * Add websocket to client
 * Keyboard input
 * Joystick input
