@@ -4,7 +4,6 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Render static JSON and see if the client works E2E with static rendering.
 * Render color
 * Render score
 * Add websocket to client
