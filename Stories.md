@@ -4,8 +4,7 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Render score in correct position (20 pixels above the polygon's position)
-
+* Need tests for 1st score position game_score.test.js
 * Add websocket to client
 * Keyboard input
 * Joystick input
