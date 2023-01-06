@@ -4,8 +4,7 @@
 # In Progress Stories
 
 # To be worked on next Stories
-* Need tests for 1st score position game_score.test.js
-* Add websocket to client
+* Add websocket to client using spike
 * Keyboard input
 * Joystick input
 
