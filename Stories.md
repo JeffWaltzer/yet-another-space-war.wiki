@@ -2,6 +2,7 @@
 * Sample SVG is in react-client/docs/
 
 # In Progress Stories
+Deploy script is empty; fix.
 
 # To be worked on next Stories
 * Add websocket to client using spike
