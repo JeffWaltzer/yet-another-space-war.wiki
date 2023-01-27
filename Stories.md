@@ -1,12 +1,7 @@
-# Reference items
-* Sample SVG is in react-client/docs/
-
 # In Progress Stories
-Deploy script is empty; fix.
+* Keyboard input
 
 # To be worked on next Stories
-* Add websocket to client using spike
-* Keyboard input
 * Joystick input
 
 # To be considered Stories
