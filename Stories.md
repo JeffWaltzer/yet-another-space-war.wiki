@@ -1,10 +1,12 @@
 # In Progress Stories
-* Keyboard input
+* Keyboard input - having a hard time setting an onKeyDown handler.
 
 # To be worked on next Stories
+* Update packages
 * Joystick input
 
 # To be considered Stories
+* Finish extracting as much code as possible from index.js and get it under test
 * Update to ES6 syntax
 * Separate clients into separate projects.
 * Move documentation out of old wiki
