@@ -1,6 +1,5 @@
 # In Progress Stories
-* Keyboard input - having a hard time setting an onKeyDown handler.
-
+* Keyboard input - We need to review the descriptions for the failing specs
 # To be worked on next Stories
 * Update packages
 * Joystick input
