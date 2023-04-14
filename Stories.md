@@ -1,6 +1,7 @@
 # In Progress Stories
-* Keyboard input - We need to review the descriptions for the failing specs
+* Keyboard input sees web-socket close itself.
 # To be worked on next Stories
+* Keyboard input - We need to review the descriptions for the failing specs
 * Update packages
 * Joystick input
 
