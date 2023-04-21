@@ -1,6 +1,7 @@
 # In Progress Stories
 * Keyboard input sees web-socket close itself.
-* Add debug to server side socket handling
+ * Appears to be because engine.io wants a response to its initial ping
+ * We need to send "3probe" (just barely possible it's "2probe") back.
 # To be worked on next Stories
 * Keyboard input - We need to review the descriptions for the failing specs
 * Update packages
