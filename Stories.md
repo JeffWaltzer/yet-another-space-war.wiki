@@ -2,6 +2,7 @@
 * Keyboard input sees web-socket close itself.
  * Appears to be because engine.io wants a response to its initial ping
  * We need to send "3probe" (just barely possible it's "2probe") back.
+ * We _might_ need to implement a "ping" handler; the websocket spec says we have to reply to pings. The server is not required to send pings, and may not be. If it's not sending them, then we're fine. Perhaps if we are, we should look into turning it off on the servier.
 # To be worked on next Stories
 * Keyboard input - We need to review the descriptions for the failing specs
 * Update packages
