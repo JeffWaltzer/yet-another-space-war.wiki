@@ -1,8 +1,10 @@
 # In Progress Stories
 * Keyboard input sees web-socket close itself.
- * Appears to be because engine.io wants a response to its initial ping
- * We need to send "3probe" (just barely possible it's "2probe") back.
- * We _might_ need to implement a "ping" handler; the websocket spec says we have to reply to pings. The server is not required to send pings, and may not be. If it's not sending them, then we're fine. Perhaps if we are, we should look into turning it off on the servier.
+ * The initial packet from the server includes a `sid` field that we must repeat back in every message to the server.
+   (Our first attempt doesn't seem to work, and that's where we left this)
+ * We also need to implement a ping handler
+[EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
+
 # To be worked on next Stories
 * Keyboard input - We need to review the descriptions for the failing specs
 * Update packages
