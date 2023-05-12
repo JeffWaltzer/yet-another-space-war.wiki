@@ -1,17 +1,17 @@
 # In Progress Stories
-* Keyboard input sees web-socket close itself.
- * The initial packet from the server includes a `sid` field that we must repeat back in every message to the server.
-   (Our first attempt doesn't seem to work, and that's where we left this)
- * We also need to implement a ping handler
-[EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
+* Finish extracting as much code as possible from index.js and get it under test
+* Figure out why we don't see the player score.
 
 # To be worked on next Stories
 * Keyboard input - We need to review the descriptions for the failing specs
 * Update packages
 * Joystick input
+* Review for further tests
 
 # To be considered Stories
-* Finish extracting as much code as possible from index.js and get it under test
+* find out how we can check for test coverage
+* We also need to implement a ping handler  (Do we need this?)
+ * [EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
 * Update to ES6 syntax
 * Separate clients into separate projects.
 * Move documentation out of old wiki
