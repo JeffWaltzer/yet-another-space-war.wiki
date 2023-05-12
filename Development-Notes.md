@@ -1,0 +1,1 @@
+ [EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
