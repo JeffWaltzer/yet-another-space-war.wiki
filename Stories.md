@@ -1,14 +1,15 @@
 # In Progress Stories
-* Finish extracting as much code as possible from index.js and get it under test
+* Get Application class under test (extract methods and refactor as necessary)
 * Figure out why we don't see the player score.
 
 # To be worked on next Stories
-* Keyboard input - We need to review the descriptions for the failing specs
+* Fix scaling/scrolling
 * Update packages
 * Joystick input
-* Review for further tests
 
 # To be considered Stories
+* support XBox controllers
+* add react test coverage tool (what tool?)
 * find out how we can check for test coverage
 * We also need to implement a ping handler  (Do we need this?)
  * [EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
