@@ -1,9 +1,9 @@
 # In Progress Stories
 * Get Application class under test (extract methods and refactor as necessary)
+* Fix scaling/scrolling
 * Figure out why we don't see the player score.
 
 # To be worked on next Stories
-* Fix scaling/scrolling
 * Update packages
 * Joystick input
 
