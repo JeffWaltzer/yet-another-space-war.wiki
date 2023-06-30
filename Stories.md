@@ -6,6 +6,7 @@
 # To be worked on next Stories
 * Update packages
 * Joystick input
+* Delete angular client
 
 # To be considered Stories
 * support XBox controllers
