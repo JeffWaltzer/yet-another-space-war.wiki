@@ -1,3 +1,7 @@
+# Notes
+* Add testing for console message on error in run (console.log is not magic; mock as per usual)
+* Do a live test
+
 # In Progress Stories
 * Get Application class under test (extract methods and refactor as necessary)
 * Fix scaling/scrolling
