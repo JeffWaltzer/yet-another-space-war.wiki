@@ -1,11 +1,13 @@
 # Notes
 * Add testing for console message on error in run (console.log is not magic; mock as per usual)
 * Do a live test
+* Remove mock for build_keyboard() and fake_keyboard in application.test.js
+* Timeboxed attempt to get game_server#render under test (it does React stuff)
 
 # In Progress Stories
-* Get Application class under test (extract methods and refactor as necessary)
 * Fix scaling/scrolling
 * Figure out why we don't see the player score.
+* Get Application class under test (extract methods and refactor as necessary)
 
 # To be worked on next Stories
 * Update packages
