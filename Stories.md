@@ -1,4 +1,5 @@
 # Notes
+* Refactor Gameboard lines 5-10 to make nil polygons testable
 * Add testing for console message on error in run (console.log is not magic; mock as per usual)
 * Do a live test
 * Remove mock for build_keyboard() and fake_keyboard in application.test.js
