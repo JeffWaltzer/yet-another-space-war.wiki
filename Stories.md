@@ -1,5 +1,5 @@
 # In Progress Stories
-* Fix scaling/scrolling
+* Figure out why we don't see the player score.
 
 # Notes
 * Timeboxed attempt to get game_server#render under test (it does React stuff)
@@ -7,7 +7,6 @@
 # To be worked on next Stories
 * Refactor Gameboard lines 5-10 to make nil polygons testable
 * Add testing for console message on error in run (console.log is not magic; mock as per usual)
-* Figure out why we don't see the player score.
 * Remove mock for build_keyboard() and fake_keyboard in application.test.js
 * Update packages
 * Joystick input
