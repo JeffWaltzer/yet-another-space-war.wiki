@@ -1,8 +1,8 @@
-# In Progress Stories
+1. # In Progress Stories
 * Figure out why we don't see the player score.
 
 # Notes
-* Timeboxed attempt to get game_server#render under test (it does React stuff)
+Try to get application on websocket open under test.
 
 # To be worked on next Stories
 * Refactor Gameboard lines 5-10 to make nil polygons testable
