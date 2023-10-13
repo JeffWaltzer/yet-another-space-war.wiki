@@ -1,4 +1,4 @@
-1. # In Progress Stories
+# In Progress Stories
 * Add specs for score and score color.   
 # Notes
 Try to get application on websocket open under test.
