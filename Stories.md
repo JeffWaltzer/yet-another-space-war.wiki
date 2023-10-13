@@ -1,15 +1,14 @@
 1. # In Progress Stories
-* Figure out why we don't see the player score.
-
+* Add specs for score and score color.   
 # Notes
 Try to get application on websocket open under test.
 
 # To be worked on next Stories
+* Joystick input
 * Refactor Gameboard lines 5-10 to make nil polygons testable
 * Add testing for console message on error in run (console.log is not magic; mock as per usual)
 * Remove mock for build_keyboard() and fake_keyboard in application.test.js
 * Update packages
-* Joystick input
 * Delete angular client
 
 # To be considered Stories
