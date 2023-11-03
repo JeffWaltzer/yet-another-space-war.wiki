@@ -1,6 +1,6 @@
 # In Progress Stories
-* Update packages
 * Joystick input
+* Update packages for server
 
 # Notes
 Try to get application on websocket open under test.
