@@ -1,5 +1,7 @@
 # In Progress Stories
 * Joystick input
+    * Skeleton for gamepad setup and polling, driven by mocks. No guts yet; add some.
+    * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
 
 # Notes
