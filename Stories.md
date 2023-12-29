@@ -1,6 +1,7 @@
 # In Progress Stories
 * Joystick input
-    * Skeleton for gamepad setup and polling. Start test driving polling next.
+    * Continue test driving gamepad state / command handling. Refactor current specs before proceeding.
+    * Continue test driving polling.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
 
