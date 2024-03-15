@@ -1,9 +1,10 @@
 # In Progress Stories
 * Joystick input
-    * Continue test driving gamepad state / command handling. Refactor current specs before proceeding.
+    * Continue test driving gamepad state / command handling.
     * Continue test driving polling.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
+* Figure out how to run subsets of the tests.
 
 # Notes
 Try to get application on websocket open under test.
