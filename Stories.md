@@ -1,7 +1,6 @@
 # In Progress Stories
 * Joystick input
-    * use angular code as guide for joystick react code.
-    * Continue test driving gamepad state / command handling.
+    * Refactor interpret command and state check functions to use tables.
     * Continue test driving polling.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
