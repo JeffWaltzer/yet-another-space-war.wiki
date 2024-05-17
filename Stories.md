@@ -1,6 +1,6 @@
 # In Progress Stories
 * Joystick input
-    * Refactor interpret command and state check functions to use tables.
+    * Refactor specs to match extraction of CommandTable
     * Continue test driving polling.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
