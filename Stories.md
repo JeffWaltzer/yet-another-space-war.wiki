@@ -1,6 +1,6 @@
 # In Progress Stories
 * Joystick input
-    * Refactor specs to match extraction of CommandTable
+    * Refactor specs to match extraction of fire button tests
     * Continue test driving polling.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
