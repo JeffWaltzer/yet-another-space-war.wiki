@@ -1,6 +1,6 @@
 # In Progress Stories
 * Joystick input
-    * Continue test driving polling.
+    * Continue test driving polling. Next test is that websocket URL is correct.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
 * Figure out how to run subsets of the tests.
