@@ -1,4 +1,7 @@
 # In Progress Stories
+* Continue cleaning up gamepad state tests and other xit'd tests.
+  Next cleanup: Remove magic number 6.
+
 * Joystick input
     * Continue test driving polling. Next test is that websocket URL is correct.
     * might be able to fix remaining test failures in makeGamepadState
