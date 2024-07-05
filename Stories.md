@@ -1,6 +1,5 @@
 # In Progress Stories
-* Continue cleaning up gamepad state tests and other xit'd tests.
-  Next cleanup: Remove magic number 6.
+* Continue cleaning up xit'd tests in `gamepads.js`. Reconsider design of `Gamepads`
 
 * Joystick input
     * Continue test driving polling. Next test is that websocket URL is correct.
