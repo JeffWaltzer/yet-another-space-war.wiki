@@ -1,5 +1,4 @@
 # In Progress Stories
-* Continue cleaning up xit'd tests in `gamepads.js`. Reconsider design of `Gamepads`
 
 * Joystick input
     * Continue test driving polling. Next test is that websocket URL is correct.
