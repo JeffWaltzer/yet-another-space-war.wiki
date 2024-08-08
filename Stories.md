@@ -11,6 +11,11 @@
 Try to get application on websocket open under test.
 
 # To be worked on next Stories
+* Go "pew!" for bullets
+* Go "vroom" for thrust
+* Go "boom" when exploding
+* Go "thunk" when shooting a rock
+* Go "sizzle" when you hit the sun.
 * (unprioritized) Get eslint.
 * Refactor Gameboard lines 5-10 to make nil polygons testable
 * Add testing for console message on error in run (console.log is not magic; mock as per usual)
