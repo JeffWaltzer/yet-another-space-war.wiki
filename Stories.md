@@ -9,6 +9,7 @@
 
 # Notes
 Try to get application on websocket open under test.
+gamepad websockets ignore screen redraws, while keyboard websocket pays attention to them. Maybe split keyboard websocket into a command socket and a screen-update socket?
 
 # To be worked on next Stories
 * Go "pew!" for bullets
