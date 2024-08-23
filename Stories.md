@@ -3,6 +3,7 @@
 * Joystick input
     * Manual test
     * Scan and clean up ServerConnection class.
+    * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway.
     * Continue test driving polling. Next test is that we notice when we drop a gamepad.
     * might be able to fix remaining test failures in makeGamepadState
     * Use window.Gamepad and window.setInterval methods (browser).
