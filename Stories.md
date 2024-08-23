@@ -1,7 +1,8 @@
 # In Progress Stories
 
 * Joystick input
-    * Continue extracting ServerConnection class.
+    * Manual test
+    * Scan and clean up ServerConnection class.
     * Continue test driving polling. Next test is that we notice when we drop a gamepad.
     * might be able to fix remaining test failures in makeGamepadState
     * Use window.Gamepad and window.setInterval methods (browser).
