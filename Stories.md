@@ -1,6 +1,7 @@
 # In Progress Stories
 
 * Joystick input
+    * We need to mock the ServerConnection constructor.
     * Manual test
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway.
     * Continue test driving polling. Next test is that we notice when we drop a gamepad.
