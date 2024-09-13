@@ -1,6 +1,8 @@
 # In Progress Stories
 
 * Joystick input
+    * Server(? unconfirmed; maybe client) closes websocket after unplug gamepad -> plug gamepad -> ship death
+      Hunh?
     * We need to mock the ServerConnection constructor.
         * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
     * Manual test
