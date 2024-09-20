@@ -2,7 +2,8 @@
 
 * Joystick input
     * Server(? unconfirmed; maybe client) closes websocket after unplug gamepad -> plug gamepad -> ship death
-      Hunh?
+      Hunh? (Maybe machine variable, 'works on my machine' -- Jeff)
+    * Try copying gamepad polling loop over from Angular; does *that* work?
     * We need to mock the ServerConnection constructor.
         * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
     * Manual test
@@ -13,7 +14,9 @@
 * Figure out how to run subsets of the tests.
 
 # Notes
-Try to get application on websocket open under test.
+* Websocket fails with using a https secure connection.
+
+* Try to get application on websocket open under test.
 gamepad websockets ignore screen redraws, while keyboard websocket pays attention to them. Maybe split keyboard websocket into a command socket and a screen-update socket?
 
 # To be worked on next Stories
