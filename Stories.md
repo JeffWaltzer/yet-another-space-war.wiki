@@ -1,9 +1,7 @@
-# In Progress Stories
+> # In Progress Stories
 
 * Joystick input
-    * Server(? unconfirmed; maybe client) closes websocket after unplug gamepad -> plug gamepad -> ship death
-      Hunh? (Maybe machine variable, 'works on my machine' -- Jeff)
-    * Try copying gamepad polling loop over from Angular; does *that* work?
+    * Use joystick events api to pick up new joysticks.
     * We need to mock the ServerConnection constructor.
         * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
     * Manual test
