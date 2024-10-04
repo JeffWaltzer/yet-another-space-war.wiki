@@ -18,6 +18,7 @@
 gamepad websockets ignore screen redraws, while keyboard websocket pays attention to them. Maybe split keyboard websocket into a command socket and a screen-update socket?
 
 # To be worked on next Stories
+* Handle flexible mapping for gamepad buttons and axes.
 * Go "pew!" for bullets
 * Go "vroom" for thrust
 * Go "boom" when exploding
