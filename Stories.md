@@ -31,6 +31,7 @@ gamepad websockets ignore screen redraws, while keyboard websocket pays attentio
 * Delete angular client
 
 # To be considered Stories
+* supply a way to turn off the keyboard if player only wants to use joystick
 * support XBox controllers
 * We also need to implement a ping handler  (Do we need this?)
  * [EngineIO protocol reference](https://github.com/socketio/engine.io-protocol#handshake)
