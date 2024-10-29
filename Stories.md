@@ -5,7 +5,7 @@
     * We need to mock the ServerConnection constructor.
         * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
     * Manual test
-    * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway.
+    * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
     * Continue test driving polling. Next test is that we notice when we drop a gamepad.
     * Use window.Gamepad and window.setInterval methods (browser).
 * Update packages for server
