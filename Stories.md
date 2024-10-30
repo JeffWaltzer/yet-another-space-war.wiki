@@ -1,7 +1,8 @@
 > # In Progress Stories
 
 * Joystick input
-    * Use joystick events api to pick up new joysticks. Done, we think. LIVE TEST!
+    * Use joystick events api to pick up new joysticks.
+      We did the polling loop wrong. The GamePad objects need to remember the DOM gamepads and we call through them.
     * Should we use gamepad id to route updates, instead of relying on position in navigator.getGamepads?
     * We need to mock the ServerConnection constructor.
         * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
