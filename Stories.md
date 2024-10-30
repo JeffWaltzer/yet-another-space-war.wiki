@@ -1,11 +1,8 @@
 > # In Progress Stories
 
 * Joystick input
-    * Use joystick events api to pick up new joysticks.
-      We did the polling loop wrong. The GamePad objects need to remember the DOM gamepads and we call through them.
-    * Should we use gamepad id to route updates, instead of relying on position in navigator.getGamepads?
-    * We need to mock the ServerConnection constructor.
-        * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
+    * We did the polling loop wrong. The GamePad objects need to remember the DOM gamepads and we call through them.
+    * Use joystick events api to notice removed joysticks.
     * Manual test
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
     * Continue test driving polling. Next test is that we notice when we drop a gamepad.
@@ -15,6 +12,8 @@
 
 # Notes
 * Websocket fails with using a https secure connection.
+* If we need to mock the ServerConnection constructor.
+    * https://jestjs.io/docs/jest-object#jestcreatemockfrommodulemodulename
 
 * Try to get application on websocket open under test.
 gamepad websockets ignore screen redraws, while keyboard websocket pays attention to them. Maybe split keyboard websocket into a command socket and a screen-update socket?
