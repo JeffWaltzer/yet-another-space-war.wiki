@@ -5,8 +5,7 @@
     * Manual test
     * Use joystick events api to notice removed joysticks.
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
-    * Continue test driving polling. Next test is that we notice when we drop a gamepad.
-    * Use window.Gamepad and window.setInterval methods (browser).
+    * Use window.Gamepad and window.setInterval methods (browser) instead of polling. i.e., get rid of polling loop and replace with per-gamepad setInterval callbacks.
 * Update packages for server
 * Figure out how to run subsets of the tests.
 
