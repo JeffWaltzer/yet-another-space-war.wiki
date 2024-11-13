@@ -1,8 +1,7 @@
 > # In Progress Stories
 
 * Joystick input
-    * We did the polling loop wrong. The GamePad objects need to remember the DOM gamepads and we call through them. Almost done; just add a test that thrust down sends to the server.
-    * Manual test
+    * Manual test fails. We're accessing a non-existent fire button in line 12 of GamePadState the first time we try to process an update.
     * Use joystick events api to notice removed joysticks.
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
     * Use window.Gamepad and window.setInterval methods (browser) instead of polling. i.e., get rid of polling loop and replace with per-gamepad setInterval callbacks.
