@@ -1,4 +1,8 @@
-> # In Progress Stories
+# In Progress Stories
+
+## BUGS
+- Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
+- Buttons don't appear to be working on gamepad.
 
 * Joystick input
     * Manual test fails. We're accessing a non-existent fire button in line 12 of GamePadState the first time we try to process an update.
@@ -30,6 +34,7 @@ gamepad websockets ignore screen redraws, while keyboard websocket pays attentio
 * Delete angular client
 
 # To be considered Stories
+* Ship doesn't reconnect on reload
 * supply a way to turn off the keyboard if player only wants to use joystick
 * support XBox controllers
 * We also need to implement a ping handler  (Do we need this?)
