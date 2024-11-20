@@ -3,6 +3,7 @@
 ## BUGS
 - Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
 - Buttons don't appear to be working on gamepad.
+- Maybe EIO is multiplexing under the hood? And we aren't faking it well?
 
 * Joystick input
     * Manual test fails. We're accessing a non-existent fire button in line 12 of GamePadState the first time we try to process an update.
