@@ -2,6 +2,7 @@
 
 ## BUGS
 - Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
+   We are not getting a ping for the heartbeat mechanism causing the server websocket to close.
 - Buttons don't appear to be working on gamepad.
 - Maybe EIO is multiplexing under the hood? And we aren't faking it well?
 
