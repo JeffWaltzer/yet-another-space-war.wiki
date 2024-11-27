@@ -3,7 +3,10 @@
 ## BUGS
 - Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
    We are not getting a ping for the heartbeat mechanism causing the server websocket to close.
+- Next thing to try is to send a ping packet from the client on connection [Heartbeat](https://github.com/socketio/engine.io-protocol?tab=readme-ov-file#heartbeat).
+
 - Buttons don't appear to be working on gamepad.
+
 - Maybe EIO is multiplexing under the hood? And we aren't faking it well?
 
 * Joystick input
