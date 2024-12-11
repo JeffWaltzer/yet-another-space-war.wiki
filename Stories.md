@@ -1,6 +1,13 @@
 # In Progress Stories
 
 ## BUGS
+- Rip out Engine.io and replace with bare websockets.
+- Start with ship_command_spec.js
+- Find other places; grep for `fake_websocket`. Too many tests fully mock it; unreliable.
+- Deprecate Angular client
+- Git label the server before ripping out engine.io
+- Overhaul react client.
+
 - Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
    We are not getting a ping for the heartbeat mechanism causing the server websocket to close.
 - Next thing to try is to send a ping packet from the client on connection [Heartbeat](https://github.com/socketio/engine.io-protocol?tab=readme-ov-file#heartbeat).
