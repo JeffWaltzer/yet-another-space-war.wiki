@@ -1,4 +1,7 @@
 # In Progress Stories
+Spiking a websocket server. Currently the result is being treated as a download; figure out what is triggering this.
+
+TBD: github repo for spike
 
 ## BUGS
 - Rip out Engine.io and replace with bare websockets.
