@@ -1,10 +1,8 @@
 # In Progress Stories
-Spiking a websocket server. Currently the result is being treated as a download; figure out what is triggering this.
-
-TBD: github repo for spike
+- Rip out Engine.io and replace with bare websockets.
+Getting odd behavior on ship_command_spec.js; tests for angular rotation and thrust should fail but don't. If we put a failing test in, it fails, but we get no error report. We're expecting method missing errors, but everything seems to run without complaint. Are we maybe exiting too early?
 
 ## BUGS
-- Rip out Engine.io and replace with bare websockets.
 - Start with ship_command_spec.js
 - Find other places; grep for `fake_websocket`. Too many tests fully mock it; unreliable.
 - Deprecate Angular client
