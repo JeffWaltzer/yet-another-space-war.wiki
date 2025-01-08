@@ -2,6 +2,12 @@
 - Rip out Engine.io and replace with bare websockets.
 Getting odd behavior on ship_command_spec.js; tests for angular rotation and thrust should fail but don't. If we put a failing test in, it fails, but we get no error report. We're expecting method missing errors, but everything seems to run without complaint. Are we maybe exiting too early?
 
+Update: We strongly suspect we're mis-handling the async stuff. The socket's on_open isn't ever getting invoked, and that's where the jasmine done() function is called, yet jasmine doesn't complain about a timeout for calling done()
+Make sure we're calling done() once and only once.
+Maybe try a different style of async test? (But the other styles don't seem well suited to callbacks).
+
+See: https://jasmine.github.io/tutorials/async#callbacks
+
 ## BUGS
 - Start with ship_command_spec.js
 - Find other places; grep for `fake_websocket`. Too many tests fully mock it; unreliable.
