@@ -1,36 +1,21 @@
 # In Progress Stories
 - Rip out Engine.io and replace with bare websockets.
-Getting odd behavior on ship_command_spec.js; tests for angular rotation and thrust should fail but don't. If we put a failing test in, it fails, but we get no error report. We're expecting method missing errors, but everything seems to run without complaint. Are we maybe exiting too early?
-
-Update: We strongly suspect we're mis-handling the async stuff. The socket's on_open isn't ever getting invoked, and that's where the jasmine done() function is called, yet jasmine doesn't complain about a timeout for calling done()
-Make sure we're calling done() once and only once.
-Maybe try a different style of async test? (But the other styles don't seem well suited to callbacks).
-
 See: https://jasmine.github.io/tutorials/async#callbacks
 
 ## BUGS
 - Start with ship_command_spec.js
 - Find other places; grep for `fake_websocket`. Too many tests fully mock it; unreliable.
 - Deprecate Angular client
-- Git label the server before ripping out engine.io
 - Overhaul react client.
-
-- Websocket is getting randomly closed. Appears to be client side. Angular client doesn't do this.
-   We are not getting a ping for the heartbeat mechanism causing the server websocket to close.
-- Next thing to try is to send a ping packet from the client on connection [Heartbeat](https://github.com/socketio/engine.io-protocol?tab=readme-ov-file#heartbeat).
 
 - Buttons don't appear to be working on gamepad.
 
-- Maybe EIO is multiplexing under the hood? And we aren't faking it well?
-
 * Joystick input
-    * Manual test fails. We're accessing a non-existent fire button in line 12 of GamePadState the first time we try to process an update.
     * Use joystick events api to notice removed joysticks.
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
     * Use window.Gamepad and window.setInterval methods (browser) instead of polling. i.e., get rid of polling loop and replace with per-gamepad setInterval callbacks.
-* Update packages for server
 * Figure out how to run subsets of the tests.
-
+    * '-m regex' to subset tests
 # Notes
 * Websocket fails with using a https secure connection.
 * If we need to mock the ServerConnection constructor.
