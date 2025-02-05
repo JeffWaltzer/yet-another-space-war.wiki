@@ -1,6 +1,7 @@
 # In Progress Stories
 - Rip out Engine.io and replace with bare websockets.
 See: https://jasmine.github.io/tutorials/async#callbacks
+- We suspect the react client packet is bad or the server is parsing it wrong.
 
 ## BUGS
 - Start with ship_command_spec.js
