@@ -1,16 +1,6 @@
 # In Progress Stories
-- Rip out Engine.io and replace with bare websockets.
-See: https://jasmine.github.io/tutorials/async#callbacks
-- We suspect the react client packet is bad or the server is parsing it wrong.
-
-## BUGS
-- Start with ship_command_spec.js
-- Find other places; grep for `fake_websocket`. Too many tests fully mock it; unreliable.
-- Deprecate Angular client
-- Overhaul react client.
-
-- Buttons don't appear to be working on gamepad.
-
+* Deprecate Angular client
+* Buttons don't appear to be working on gamepad.
 * Joystick input
     * Use joystick events api to notice removed joysticks.
     * We don't handle websockets the same for keyboards and gamepads. Especially, the gamepad sockets are never used for a redraw, but they get all the data anyway. We have a mechanism for turning that off in the server.
